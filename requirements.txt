@@ -1,0 +1,9 @@
+pandas
+vaderSentiment
+pyspark
+dash
+dash-bootstrap-components
+plotly
+pyngrok
+requests
+python-dotenv

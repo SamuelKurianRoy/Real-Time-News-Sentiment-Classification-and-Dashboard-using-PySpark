@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  news-sentiment-app:
+    build: .
+    container_name: news-sentiment-dashboard
+    ports:
+      - "8050:8050"
+    environment:
+      - NEWS_API_KEY=${NEWS_API_KEY}
+      - NGROK_AUTH=${NGROK_AUTH}
+    env_file:
+      - .env
+    volumes:
+      - ./stream_input:/content/stream_input
+    restart: unless-stopped
